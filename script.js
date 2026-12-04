@@ -16,3 +16,5 @@ const menuToggle=document.querySelector('.menu-toggle');const nav=document.query
   const tag=document.createElement('div');tag.className='video-tag';tag.innerHTML='<i class="live-dot"></i> DIRECT YOUTUBE';frame.appendChild(tag);
  }catch(e){/* Keep the fallback design if Supabase is not configured yet. */}
 })();
+
+(function(){const b=document.getElementById('cookie-banner');if(!b)return;const k='amt-cookie-consent-v1';function save(v){try{localStorage.setItem(k,JSON.stringify({choice:v,at:new Date().toISOString()}));}catch(e){}b.hidden=true;}function show(){b.hidden=false;}document.getElementById('cookie-accept')?.addEventListener('click',()=>save('accepted'));document.getElementById('cookie-reject')?.addEventListener('click',()=>save('rejected'));document.getElementById('cookie-settings-link')?.addEventListener('click',e=>{e.preventDefault();show();});try{if(!JSON.parse(localStorage.getItem(k)||'null'))show();}catch(e){show();}})();
